@@ -1,0 +1,27 @@
+# Dépendances
+node_modules/
+vendor/
+venv/
+
+# Builds
+dist/
+build/
+target/
+
+# Environnements
+.env
+*.env
+
+# Logs
+*.log
+
+# Éditeurs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets (fichiers volumineux)
+**/dataset/
+*.csv
+
